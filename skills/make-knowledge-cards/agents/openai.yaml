@@ -1,0 +1,4 @@
+interface:
+  display_name: "Make Knowledge Cards"
+  short_description: "Turn pasted or local text into knowledge cards"
+  default_prompt: "用 $make-knowledge-cards 把我粘贴的文章或指定的本地 Markdown/TXT 文件整理成知识卡片。"
